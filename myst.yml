@@ -1,0 +1,17 @@
+version: 1
+project:
+  title: 量潮语用工程日志
+  description: 记录并分析阅读过程中产生的不适
+  keywords: [量潮, 语用工程, 日志]
+  authors:
+    - name: 量潮科技
+  license: CC-BY-4.0
+  toc:
+    - file: README.md
+    - title: quanttide-auth-toolkit
+      children:
+        - file: quanttide-auth-toolkit/2026-12-12.md
+site:
+  template: book-theme
+  options:
+    folders: true
