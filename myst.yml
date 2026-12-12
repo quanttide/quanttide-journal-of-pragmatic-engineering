@@ -8,6 +8,9 @@ project:
   license: CC-BY-4.0
   toc:
     - file: README.md
+    - title: default
+      children:
+        - file: default/2026-12-12.md
     - title: quanttide-auth-toolkit
       children:
         - file: quanttide-auth-toolkit/2026-12-12.md
