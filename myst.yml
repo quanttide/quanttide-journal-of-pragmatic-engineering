@@ -11,6 +11,9 @@ project:
     - title: quanttide-auth
       children:
         - file: quanttide-auth/2026-12-12.md
+    - title: quanttide-course
+      children:
+        - file: quanttide-course/2026-12-13.md
 site:
   template: book-theme
   options:
